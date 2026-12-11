@@ -17,6 +17,7 @@ def test_entry_gate() -> None:
     assert 1 <= len(line) <= 200
     assert "\n" not in line
     assert text.count("\n") == 1 and text.endswith("\n")
+    assert "2027" in line and "AI agents" in line and "Bitcoin" in line
     assert "most" in line and "USDT on Lightning" in line
     assert "dollar-denominated" in line and "60%" in line and "because" in line
     assert "March 21" not in line and "Coinbase" not in line and "x402" not in line
